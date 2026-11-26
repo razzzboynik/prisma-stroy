@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRISMA (ПризмаСтрой) — Строительство домов и отделка под ключ | Москва, МО и Чувашия</title>
+  <meta name="description" content="Строительная компания PRISMA (ПризмаСтрой). Строительство каркасных домов, A-Frame, домов из газобетона и кирпича, внутренняя и наружная отделка под ключ в Москве, Московской области и Чувашской Республике (Чебоксары). Руководитель: Орлов Роберт Юрьевич. Тел: +7 (999) 974-44-80." />
+  <meta name="keywords" content="строительство домов Москва, строительство домов Чебоксары, каркасные дома Чувашия, A-frame под ключ, отделка домов Москва, ремонт под ключ Чебоксары, строительная бригада ПризмаСтрой, PRISMA строй, Орлов Роберт Юрьевич" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="PRISMA (ПризмаСтрой) — Строительство и реновация домов" />
+  <meta property="og:description" content="Полный спектр строительных и отделочных работ в Москве, МО и Чувашской Республике. Рассчитайте смету онлайн за 1 минуту." />
+  <meta property="og:type" content="website" />
+
+  <!-- Структурированные данные Schema.org для поисковых систем (Яндекс / Google) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GeneralContractor",
+    "name": "PRISMA — Компания строительства и реновации (ПризмаСтрой)",
+    "founder": {
+      "@type": "Person",
+      "name": "Орлов Роберт Юрьевич"
+    },
+    "telephone": "+7-999-974-44-80",
+    "url": "https://razzzboynik.github.io/prisma-stroy/",
+    "areaServed": [
+      {
+        "@type": "AdministrativeArea",
+        "name": "Москва и Московская область"
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Чувашская Республика (Чебоксары, Новочебоксарск)"
+      }
+    ],
+    "knowsAbout": [
+      "Строительство каркасных домов",
+      "Строительство A-Frame домов",
+      "Строительство из газобетона и кирпича",
+      "Внутренняя отделка домов и коттеджей",
+      "Кровельные и фасадные работы",
+      "Монтаж инженерных коммуникаций"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --primary: #183A4A;
+      --primary-dark: #102834;
+      --accent: #7EA38C;
+      --accent-hover: #688e76;
+      --bg-light: #F5F7F8;
+      --white: #FFFFFF;
+      --text-main: #1E293B;
+      --text-muted: #64748B;
+      --border: #E2E8F0;
+      --shadow: 0 10px 30px rgba(24, 58, 74, 0.08);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      color: var(--text-main);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: var(--primary-dark);
+      color: #CBD5E1;
+      font-size: 13px;
+      padding: 8px 0;
+    }
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .region-switcher {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .region-btn {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 12px;
+      transition: 0.2s;
+    }
+    .region-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* Header */
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+    }
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+      gap: 16px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+    .logo-text strong {
+      display: block;
+      font-size: 22px;
+      letter-spacing: 1px;
+      color: var(--primary);
+      line-height: 1.1;
+    }
+    .logo-text span {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--text-muted);
+    }
+    nav {
+      display: flex;
+      gap: 22px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 500;
+      font-size: 15px;
+      transition: 0.2s;
+    }
+    nav a:hover { color: var(--accent); }
+    .header-contacts {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .phone-link {
+      font-weight: 700;
+      font-size: 17px;
+      color: var(--primary);
+      text-decoration: none;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 15px;
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--white);
+    }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+    .btn-dark {
+      background: var(--primary);
+      color: var(--white);
+    }
+    .btn-dark:hover { background: var(--primary-dark); }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+    }
+    .btn-outline:hover { background: var(--primary); color: #fff; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      background: linear-gradient(125deg, rgba(16, 40, 52, 0.92), rgba(24, 58, 74, 0.86)),
+                  url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: var(--white);
+      padding: 80px 0 90px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(126, 163, 140, 0.25);
+      border: 1px solid var(--accent);
+      color: #D1FAE5;
+      padding: 6px 14px;
+      border-radius: 99px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: 42px;
+      line-height: 1.18;
+      margin-bottom: 20px;
+      font-weight: 800;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #E2E8F0;
+      margin-bottom: 30px;
+      max-width: 620px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      padding-top: 24px;
+    }
+    .stat-item strong {
+      display: block;
+      font-size: 24px;
+      color: var(--accent);
+    }
+    .stat-item span {
+      font-size: 13px;
+      color: #CBD5E1;
+    }
+
+    .hero-card {
+      background: var(--white);
+      color: var(--text-main);
+      padding: 30px;
+      border-radius: var(--radius);
+      box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+    }
+    .hero-card h3 {
+      font-size: 21px;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .hero-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    /* Forms */
+    .form-group { margin-bottom: 14px; }
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--primary);
+    }
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      font-size: 15px;
+      font-family: inherit;
+      transition: 0.2s;
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(126,163,140,0.2);
+    }
+
+    /* Sections */
+    section { padding: 75px 0; }
+    .bg-light { background: var(--bg-light); }
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px;
+    }
+    .section-header h2 {
+      font-size: 34px;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 16px;
+    }
+
+    /* Calculator / Quiz */
+    .quiz-box {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 36px;
+      border: 1px solid var(--border);
+    }
+    .quiz-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 32px;
+    }
+    .quiz-options {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .option-card {
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      cursor: pointer;
+      transition: 0.2s;
+      font-weight: 600;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .option-card.selected {
+      border-color: var(--accent);
+      background: rgba(126, 163, 140, 0.1);
+      color: var(--primary);
+    }
+    .range-wrap { margin: 20px 0 26px; }
+    .range-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--primary);
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+    .quiz-summary {
+      background: var(--primary);
+      color: #fff;
+      padding: 28px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .price-tag {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 10px 0 18px;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .service-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      transition: 0.25s;
+    }
+    .service-card:hover { transform: translateY(-5px); }
+    .service-img {
+      height: 195px;
+      width: 100%;
+      object-fit: cover;
+      background: #cbd5e1;
+    }
+    .service-body {
+      padding: 22px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .service-body h3 {
+      font-size: 19px;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+    .service-body p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+    .service-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .service-price {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 15px;
+    }
+
+    /* Regions */
+    .regions-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 26px;
+    }
+    .region-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 28px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .region-card h3 {
+      color: var(--primary);
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+    .region-list {
+      list-style: none;
+      margin: 16px 0 22px;
+    }
+    .region-list li {
+      padding: 6px 0;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .region-list li::before {
+      content: "✓";
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    /* Portfolio */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .project-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--white);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .project-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: cover;
+    }
+    .project-info { padding: 18px; }
+    .project-loc {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+    }
+    .project-info h4 {
+      font-size: 17px;
+      color: var(--primary);
+      margin: 4px 0 8px;
+    }
+
+    /* About / Director */
+    .director-box {
+      background: var(--primary);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .director-box h2 { font-size: 30px; margin-bottom: 14px; }
+    .director-box p { color: #E2E8F0; margin-bottom: 16px; }
+    .contact-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .pill {
+      background: rgba(255,255,255,0.1);
+      padding: 10px 16px;
+      border-radius: 10px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    .pill:hover { background: var(--accent); border-color: var(--accent); }
+
+    /* Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 20px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: var(--white);
+      border-radius: var(--radius);
+      max-width: 500px;
+      width: 100%;
+      padding: 30px;
+      position: relative;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+    }
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 18px;
+      background: none;
+      border: none;
+      font-size: 24px;
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+    .preview-box {
+      background: var(--bg-light);
+      border: 1px dashed var(--accent);
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      white-space: pre-line;
+      margin: 14px 0;
+      color: var(--primary);
+    }
+    .modal-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary-dark);
+      color: #94A3B8;
+      padding: 50px 0 30px;
+      font-size: 14px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1fr;
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+    footer h4 { color: #fff; margin-bottom: 12px; font-size: 16px; }
+    footer a { color: #CBD5E1; text-decoration: none; }
+    footer a:hover { color: var(--accent); }
+
+    @media (max-width: 960px) {
+      .hero-grid, .quiz-grid, .director-box { grid-template-columns: 1fr; }
+      .services-grid, .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+      nav { display: none; }
+    }
+    @media (max-width: 640px) {
+      .services-grid, .portfolio-grid, .regions-grid, .quiz-options { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 30px; }
+      .hero-stats { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Верхняя панель выбора региона -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="region-switcher">
+        <span>Ваш регион:</span>
+        <button class="region-btn active" onclick="setRegion('all', this)">Москва, МО и Чувашия</button>
+        <button class="region-btn" onclick="setRegion('msk', this)">Москва и МО</button>
+        <button class="region-btn" onclick="setRegion('chuv', this)">Чувашская Республика (Чебоксары)</button>
+      </div>
+      <div>Исполнитель: <strong>Орлов Роберт Юрьевич</strong> | Работаем по договору</div>
+    </div>
+  </div>
+
+  <!-- Шапка сайта -->
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <svg width="44" height="44" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="50,6 92,86 8,86" fill="#183A4A"/>
+          <polygon points="50,6 92,86 50,66" fill="#7EA38C"/>
+          <polygon points="50,28 73,74 27,74" fill="#FFFFFF"/>
+          <line x1="50" y1="6" x2="50" y2="28" stroke="#FFFFFF" stroke-width="3"/>
+          <line x1="8" y1="86" x2="27" y2="74" stroke="#FFFFFF" stroke-width="3"/>
+          <line x1="92" y1="86" x2="73" y2="74" stroke="#FFFFFF" stroke-width="3"/>
+        </svg>
+        <div class="logo-text">
+          <strong>PRISMA</strong>
+          <span>Компания строительства & реновации</span>
+        </div>
+      </a>
+
+      <nav>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#services">Все услуги</a>
+        <a href="#regions">Регионы работы</a>
+        <a href="#portfolio">Объекты</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-contacts">
+        <a href="tel:+79999744480" class="phone-link">8 (999) 974-44-80</a>
+        <a href="https://max.ru/u/f9LHodD0cOJ_D7sgT_oqAGTago4TutB0ztMg1nuH26LQXN5f2Q6UZ4IzaEE" target="_blank" rel="noopener" class="btn btn-primary">Написать в MAX</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Главный экран (Hero) -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge" id="hero-badge">Москва • Московская область • Чувашская Республика</span>
+        <h1 id="hero-title">Строительство домов и профессиональная отделка под ключ</h1>
+        <p id="hero-subtitle">Полный цикл работ от фундамента и возведения коробки (каркасные дома, A-Frame, газобетон, кирпич) до чистовой дизайнерской отделки и инженерных сетей. Собственные бригады без посредников.</p>
+        <div class="hero-actions">
+          <a href="#calculator" class="btn btn-primary">Рассчитать стоимость онлайн</a>
+          <a href="https://max.ru/u/f9LHodD0cOJ_D7sgT_oqAGTago4TutB0ztMg1nuH26LQXN5f2Q6UZ4IzaEE" target="_blank" rel="noopener" class="btn btn-dark" style="border: 1px solid rgba(255,255,255,0.25);">Чат с инженером в MAX</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>От 18 000 ₽/м²</strong>
+            <span>Строительство теплого контура</span>
+          </div>
+          <div class="stat-item">
+            <strong>2 региона</strong>
+            <span>Бригады в Москве и Чебоксарах</span>
+          </div>
+          <div class="stat-item">
+            <strong>Гарантия 5 лет</strong>
+            <span>Фиксированная смета в договоре</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Бесплатный выезд и смета</h3>
+        <p>Оставьте заявку — данные сразу скопируются для мгновенной отправки руководителю в мессенджер MAX или на почту.</p>
+        <form onsubmit="handleQuickSubmit(event, 'Быстрая заявка с главного экрана')">
+          <div class="form-group">
+            <label>Ваше имя</label>
+            <input type="text" class="form-control" name="name" placeholder="Например: Алексей" required />
+          </div>
+          <div class="form-group">
+            <label>Ваш телефон / MAX</label>
+            <input type="tel" class="form-control" name="phone" placeholder="+7 (___) ___-__-__" required />
+          </div>
+          <div class="form-group">
+            <label>Регион объекта</label>
+            <select class="form-control" name="region">
+              <option value="Москва и Московская область">Москва и Московская область</option>
+              <option value="Чувашская Республика (Чебоксары)">Чувашская Республика (Чебоксары / районы)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Что планируете?</label>
+            <select class="form-control" name="service">
+              <option value="Строительство дома под ключ">Строительство дома под ключ</option>
+              <option value="Каркасный дом / A-Frame">Каркасный дом / A-Frame</option>
+              <option value="Внутренняя отделка / ремонт">Внутренняя отделка дома или квартиры</option>
+              <option value="Кровля, фасад, фундамент">Кровля, фасад или фундамент</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Отправить заявку в MAX</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Калькулятор стоимости -->
+  <section id="calculator" class="bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Калькулятор стоимости строительства и отделки</h2>
+        <p>Выберите тип работ, материал и площадь объекта — система рассчитает ориентировочную смету и сформирует готовую заявку для мессенджера MAX.</p>
+      </div>
+
+      <div class="quiz-box">
+        <div class="quiz-grid">
+          <div>
+            <label style="font-weight:700; display:block; margin-bottom:10px; color:var(--primary);">1. Выберите направление работ:</label>
+            <div class="quiz-options" id="calc-types">
+              <div class="option-card selected" data-rate="24000" onclick="selectCalcType(this)">🏠 Каркасный дом / A-Frame</div>
+              <div class="option-card" data-rate="34000" onclick="selectCalcType(this)">🧱 Дом из газобетона / кирпича</div>
+              <div class="option-card" data-rate="14500" onclick="selectCalcType(this)">🎨 Внутренняя отделка под ключ</div>
+              <div class="option-card" data-rate="8500" onclick="selectCalcType(this)">🔨 Фасад, кровля или фундамент</div>
+            </div>
+
+            <div class="range-wrap">
+              <div class="range-header">
+                <span>2. Площадь объекта:</span>
+                <span id="area-display">85 м²</span>
+              </div>
+              <input type="range" id="area-range" min="20" max="450" step="5" value="85" oninput="updateCalc()" />
+            </div>
+
+            <div class="form-group">
+              <label>3. Регион проведения работ:</label>
+              <select id="calc-region" class="form-control" onchange="updateCalc()">
+                <option value="Чувашская Республика (Чебоксары)">Чувашская Республика (Чебоксары и область)</option>
+                <option value="Москва и Московская область">Москва и Московская область</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="quiz-summary">
+            <div>
+              <span style="font-size:13px; text-transform:uppercase; letter-spacing:1px; color:#CBD5E1;">Предварительный расчет:</span>
+              <div class="price-tag" id="calc-price">2 040 000 ₽</div>
+              <p style="font-size:14px; color:#E2E8F0; margin-bottom:20px;">
+                В расчет включены базовые работы и материалы. Точную смету подготовит <strong>Орлов Роберт Юрьевич</strong> после уточнения деталей проекта.
+              </p>
+            </div>
+            <div>
+              <div class="form-group">
+                <input type="text" id="calc-name" class="form-control" placeholder="Ваше имя" style="margin-bottom:10px;" />
+                <input type="tel" id="calc-phone" class="form-control" placeholder="Ваш телефон" />
+              </div>
+              <button type="button" class="btn btn-primary" style="width:100%;" onclick="submitCalc()">Отправить расчет в MAX</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Спектр услуг -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2>Весь спектр строительных и отделочных услуг</h2>
+        <p>Выполняем как комплексное возведение домов с нуля, так и отдельные этапы строительства и реновации.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <img class="service-img" src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=800&q=80" alt="Каркасные дома и A-Frame" />
+          <div class="service-body">
+            <h3>Каркасные дома и A-Frame</h3>
+            <p>Проектирование и сборка теплых энергоэффективных каркасных домов и домов-шалашей A-Frame из сухой строганой доски с утеплением 200 мм.</p>
+            <div class="service-footer">
+              <span class="service-price">от 22 000 ₽/м²</span>
+              <button class="btn btn-outline" style="padding:8px 14px; font-size:13px;" onclick="openOrderModal('Каркасные дома и A-Frame')">Заказать</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img class="service-img" src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=800&q=80" alt="Дома из газобетона и кирпича" />
+          <div class="service-body">
+            <h3>Дома из газобетона и кирпича</h3>
+            <p>Капитальное каменное домостроение: кладка газобетонных блоков, керамики и облицовочного кирпича с армированием и монолитными перекрытиями.</p>
+            <div class="service-footer">
+              <span class="service-price">от 32 000 ₽/м²</span>
+              <button class="btn btn-outline" style="padding:8px 14px; font-size:13px;" onclick="openOrderModal('Дома из газобетона и кирпича')">Заказать</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img class="service-img" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="Внутренняя отделка под ключ" />
+          <div class="service-body">
+            <h3>Внутренняя отделка под ключ</h3>
+            <p>Черновая и чистовая отделка коттеджей, таунхаусов и квартир: механизированная штукатурка, стяжка пола, гипсокартон, покраска, укладка плитки и ламината.</p>
+            <div class="service-footer">
+              <span class="service-price">от 12 000 ₽/м²</span>
+              <button class="btn btn-outline" style="padding:8px 14px; font-size:13px;" onclick="openOrderModal('Внутренняя отделка под ключ')">Заказать</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img class="service-img" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80" alt="Фундаментные и бетонные работы" />
+          <div class="service-body">
+            <h3>Фундаменты и промышленные полы</h3>
+            <p>Монолитные плиты, УШП, ленточные и свайно-ростверковые фундаменты, а также заливка промышленных бетонных полов с топпингом.</p>
+            <div class="service-footer">
+              <span class="service-price">от 4 500 ₽/м²</span>
+              <button class="btn btn-outline" style="padding:8px 14px; font-size:13px;" onclick="openOrderModal('Фундаменты и бетонные работы')">Заказать</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img class="service-img" src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=800&q=80" alt="Кровельные и фасадные работы" />
+          <div class="service-body">
+            <h3>Кровля и фасады</h3>
+            <p>Монтаж фальцевой кровли, металлочерепицы, мягкой кровли, утепление фасадов, планкен, имитация бруса, мокрый фасад и водосточные системы.</p>
+            <div class="service-footer">
+              <span class="service-price">от 1 800 ₽/м²</span>
+              <button class="btn btn-outline" style="padding:8px 14px; font-size:13px;" onclick="openOrderModal('Кровля и фасадные работы')">Заказать</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img class="service-img" src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80" alt="Инженерные сети и коммуникации" />
+          <div class="service-body">
+            <h3>Инженерные коммуникации</h3>
+            <p>Разводка электрики по ГОСТ, монтаж котельных, водяных теплых полов, радиаторного отопления, водоснабжения и канализации под ключ.</p>
+            <div class="service-footer">
+              <span class="service-price">по смете</span>
+              <button class="btn btn-outline" style="padding:8px 14px; font-size:13px;" onclick="openOrderModal('Инженерные коммуникации')">Заказать</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Два региона присутствия -->
+  <section id="regions" class="bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Работаем одновременно в двух регионах</h2>
+        <p>Сформированные бригады и проверенные поставщики материалов в Московском регионе и в Чувашской Республике.</p>
+      </div>
+
+      <div class="regions-grid">
+        <div class="region-card">
+          <h3>📍 Москва и Московская область</h3>
+          <p>Строительство загородных домов и коттеджей по всем направлениям Подмосковья, а также комплексный ремонт квартир и домов.</p>
+          <ul class="region-list">
+            <li>Выезд инженера на участок для замеров и оценки грунта</li>
+            <li>Строительство домов для круглогодичного проживания и баз отдыха</li>
+            <li>Дизайнерский и капитальный ремонт коттеджей под ключ</li>
+            <li>Поэтапная оплата по актам выполненных работ</li>
+          </ul>
+          <button class="btn btn-dark" onclick="openOrderModal('Объект в Москве / МО')">Рассчитать объект в Москве</button>
+        </div>
+
+        <div class="region-card">
+          <h3>📍 Чувашская Республика (Чебоксары)</h3>
+          <p>Работаем по всей Чувашии: Чебоксары, Новочебоксарск, Кугеси, Цивильск, Канаш и пригородные коттеджные поселки.</p>
+          <ul class="region-list">
+            <li>Прямые поставки пиломатериала, бетона и отделочных материалов</li>
+            <li>Строительство каркасных домов, A-Frame, бань и каменных коттеджей</li>
+            <li>Внутренняя отделка новостроек и частных домов</li>
+            <li>Личный контроль качества на каждом этапе</li>
+          </ul>
+          <button class="btn btn-dark" onclick="openOrderModal('Объект в Чувашской Республике')">Рассчитать объект в Чувашии</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Портфолио -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <h2>Примеры выполненных проектов</h2>
+        <p>Реальные стандарты качества компании PRISMA (ПризмаСтрой).</p>
+      </div>
+
+      <div class="portfolio-grid">
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=80" alt="A-Frame 6x8 с террасой" />
+          <div class="project-info">
+            <span class="project-loc">Чувашская Республика</span>
+            <h4>Дом A-Frame 6×8 м с панорамным остеклением и террасой</h4>
+            <p style="font-size:13px; color:var(--text-muted);">Полный цикл: свайный фундамент, силовой каркас, утепление 200 мм, фальцевая кровля и внутренняя отделка имитацией бруса.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" alt="Коттедж из газобетона" />
+          <div class="project-info">
+            <span class="project-loc">Московская область</span>
+            <h4>Коттедж из газобетона 165 м² с комбинированным фасадом</h4>
+            <p style="font-size:13px; color:var(--text-muted);">Монолитная плита, теплый контур, разводка инженерных сетей и предчистовая отделка White Box.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Отделка загородного дома" />
+          <div class="project-info">
+            <span class="project-loc">Чебоксары / Москва</span>
+            <h4>Комплексная внутренняя отделка загородного дома</h4>
+            <p style="font-size:13px; color:var(--text-muted);">Керамогранит, инженерная доска, скрытые двери, монтаж освещения и сантехники под ключ.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Блок руководителя и прямых контактов -->
+  <section id="contacts" class="bg-light">
+    <div class="container">
+      <div class="director-box">
+        <div>
+          <span class="badge" style="margin-bottom:12px;">Прямой контакт без посредников</span>
+          <h2>Орлов Роберт Юрьевич</h2>
+          <p>Руководитель строительной компании <strong>PRISMA (ПризмаСтрой)</strong>. Лично отвечаю за соблюдение сроков, прозрачность сметы и качество работ на каждом объекте в Москве, МО и Чувашской Республике.</p>
+          <div class="contact-pills">
+            <a href="tel:+79999744480" class="pill">📞 Основной: 8 (999) 974-44-80</a>
+            <a href="https://max.ru/u/f9LHodD0cOJ_D7sgT_oqAGTago4TutB0ztMg1nuH26LQXN5f2Q6UZ4IzaEE" target="_blank" rel="noopener" class="pill" style="background:var(--accent); border-color:var(--accent);">💬 Мессенджер MAX (8 917 067-20-86)</a>
+            <a href="mailto:prismastroy@mail.ru?subject=Заявка%20с%20сайта%20PRISMA" class="pill">✉️ Написать на почту</a>
+          </div>
+        </div>
+
+        <div style="background:rgba(255,255,255,0.08); padding:26px; border-radius:12px; border:1px solid rgba(255,255,255,0.15);">
+          <h3 style="margin-bottom:12px; font-size:19px;">Быстрая отправка в MAX</h3>
+          <p style="font-size:13px; margin-bottom:16px;">Нажмите кнопку ниже — мы скопируем шаблон заявки и сразу откроем ваш диалог в мессенджере MAX.</p>
+          <button class="btn btn-primary" style="width:100%;" onclick="openOrderModal('Консультация с руководителем')">Сформировать заявку для MAX</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Подвал -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>PRISMA — ПризмаСтрой</h4>
+          <p>Компания строительства и реновации. Возведение каркасных, модульных, A-Frame и каменных домов, отделка под ключ в Москве, Московской области и Чувашской Республике.</p>
+        </div>
+        <div>
+          <h4>Услуги</h4>
+          <p><a href="#services">Каркасные и A-Frame дома</a></p>
+          <p><a href="#services">Дома из газобетона и кирпича</a></p>
+          <p><a href="#services">Внутренняя отделка под ключ</a></p>
+          <p><a href="#services">Фундаменты, кровля и фасады</a></p>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <p>Исполнитель: Орлов Роберт Юрьевич</p>
+          <p>Телефон: <a href="tel:+79999744480">8 (999) 974-44-80</a></p>
+          <p>Мессенджер MAX: <a href="https://max.ru/u/f9LHodD0cOJ_D7sgT_oqAGTago4TutB0ztMg1nuH26LQXN5f2Q6UZ4IzaEE" target="_blank" rel="noopener">8 (917) 067-20-86 (Перейти в чат)</a></p>
+        </div>
+      </div>
+      <div style="border-top:1px solid rgba(255,255,255,0.1); padding-top:20px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+        <span>© 2026 PRISMA (ПризмаСтрой). Все права защищены.</span>
+        <span id="saved-leads-count" style="cursor:pointer; text-decoration:underline;" onclick="showSavedLeads()">Журнал заявок (0)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно оформления и отправки заявки -->
+  <div class="modal-overlay" id="order-modal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal()">×</button>
+      <h3 style="color:var(--primary); margin-bottom:6px;" id="modal-title">Оформление заявки</h3>
+      <p style="font-size:13px; color:var(--text-muted);" id="modal-desc">Заполните данные — заявка автоматически скопируется в буфер обмена и откроется мессенджер MAX.</p>
+
+      <div id="modal-form-step">
+        <div class="form-group" style="margin-top:14px;">
+          <label>Выбранная услуга</label>
+          <input type="text" id="modal-service" class="form-control" />
+        </div>
+        <div class="form-group">
+          <label>Регион</label>
+          <select id="modal-region" class="form-control">
+            <option value="Москва и Московская область">Москва и Московская область</option>
+            <option value="Чувашская Республика (Чебоксары)">Чувашская Республика (Чебоксары)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Ваше имя</label>
+          <input type="text" id="modal-name" class="form-control" placeholder="Введите имя" />
+        </div>
+        <div class="form-group">
+          <label>Телефон для связи</label>
+          <input type="tel" id="modal-phone" class="form-control" placeholder="+7 (___) ___-__-__" />
+        </div>
+        <button class="btn btn-primary" style="width:100%;" onclick="processOrderFromModal()">Сформировать и открыть MAX</button>
+      </div>
+
+      <div id="modal-result-step" style="display:none;">
+        <div style="background:#DCFCE7; color:#166534; padding:10px 14px; border-radius:8px; font-size:13px; font-weight:600; margin-top:12px;">
+          ✅ Текст заявки скопирован! Нажмите кнопку ниже, чтобы открыть чат в MAX и вставить сообщение (Ctrl+V / Вставить).
+        </div>
+        <div class="preview-box" id="lead-preview-text"></div>
+        <div class="modal-actions">
+          <a id="max-direct-btn" href="https://max.ru/u/f9LHodD0cOJ_D7sgT_oqAGTago4TutB0ztMg1nuH26LQXN5f2Q6UZ4IzaEE" target="_blank" rel="noopener" class="btn btn-primary">
+            💬 Перейти в мессенджер MAX и отправить
+          </a>
+          <a id="mail-direct-btn" href="#" class="btn btn-dark">
+            ✉️ Продублировать на электронную почту
+          </a>
+          <button type="button" class="btn btn-outline" onclick="copyLeadAgain()">📋 Скопировать текст еще раз</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const MAX_PROFILE_URL = "https://max.ru/u/f9LHodD0cOJ_D7sgT_oqAGTago4TutB0ztMg1nuH26LQXN5f2Q6UZ4IzaEE";
+    let currentRate = 24000;
+    let currentType = "Каркасный дом / A-Frame";
+    let lastGeneratedText = "";
+
+    function setRegion(reg, btn) {
+      document.querySelectorAll('.region-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const badge = document.getElementById('hero-badge');
+      const title = document.getElementById('hero-title');
+      if (reg === 'msk') {
+        badge.textContent = "Москва и Московская область • Выезд бригад по всем направлениям";
+        title.textContent = "Строительство домов и отделка под ключ в Москве и МО";
+      } else if (reg === 'chuv') {
+        badge.textContent = "Чувашская Республика • Чебоксары, Новочебоксарск и вся Чувашия";
+        title.textContent = "Строительство домов и отделка под ключ в Чувашской Республике";
+      } else {
+        badge.textContent = "Москва • Московская область • Чувашская Республика";
+        title.textContent = "Строительство домов и профессиональная отделка под ключ";
+      }
+    }
+
+    function selectCalcType(el) {
+      document.querySelectorAll('#calc-types .option-card').forEach(c => c.classList.remove('selected'));
+      el.classList.add('selected');
+      currentRate = parseInt(el.dataset.rate, 10);
+      currentType = el.textContent.trim();
+      updateCalc();
+    }
+
+    function updateCalc() {
+      const area = parseInt(document.getElementById('area-range').value, 10);
+      document.getElementById('area-display').textContent = area + " м²";
+      const total = area * currentRate;
+      document.getElementById('calc-price').textContent = total.toLocaleString('ru-RU') + " ₽";
+    }
+
+    function saveLeadToLocal(text) {
+      const leads = JSON.parse(localStorage.getItem('prisma_leads') || '[]');
+      leads.unshift({ date: new Date().toLocaleString('ru-RU'), text });
+      localStorage.setItem('prisma_leads', JSON.stringify(leads));
+      updateLeadsCounter();
+    }
+
+    function updateLeadsCounter() {
+      const leads = JSON.parse(localStorage.getItem('prisma_leads') || '[]');
+      document.getElementById('saved-leads-count').textContent = `Журнал заявок (${leads.length})`;
+    }
+
+    function showSavedLeads() {
+      const leads = JSON.parse(localStorage.getItem('prisma_leads') || '[]');
+      if (!leads.length) {
+        alert("Пока сохраненных заявок в этом браузере нет.");
+        return;
+      }
+      const list = leads.map((l, i) => `${i + 1}. [${l.date}]\n${l.text}`).join("\n\n-----------------\n\n");
+      alert("Сохраненные заявки с сайта:\n\n" + list);
+    }
+
+    function copyTextToClipboard(text) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).catch(() => {});
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+    }
+
+    function showReadyLeadModal(leadText) {
+      lastGeneratedText = leadText;
+      copyTextToClipboard(leadText);
+      saveLeadToLocal(leadText);
+
+      document.getElementById('modal-form-step').style.display = 'none';
+      document.getElementById('modal-result-step').style.display = 'block';
+      document.getElementById('modal-title').textContent = "Заявка готова к отправке!";
+      document.getElementById('modal-desc').textContent = "Мы скопировали текст заявки. Нажмите кнопку MAX — откроется ваш чат с руководителем.";
+      document.getElementById('lead-preview-text').textContent = leadText;
+
+      const mailSubject = encodeURIComponent("Новая заявка с сайта PRISMA (ПризмаСтрой)");
+      const mailBody = encodeURIComponent(leadText);
+      document.getElementById('mail-direct-btn').href = `mailto:prismastroy@mail.ru?subject=${mailSubject}&body=${mailBody}`;
+
+      document.getElementById('order-modal').classList.add('open');
+      window.open(MAX_PROFILE_URL, '_blank', 'noopener');
+    }
+
+    function handleQuickSubmit(e, source) {
+      e.preventDefault();
+      const form = e.target;
+      const name = form.name.value.trim();
+      const phone = form.phone.value.trim();
+      const region = form.region.value;
+      const service = form.service.value;
+
+      const leadText = `Здравствуйте, Роберт Юрьевич! Заявка с сайта PRISMA:\n• Имя: ${name}\n• Телефон: ${phone}\n• Регион: ${region}\n• Услуга: ${service}`;
+      showReadyLeadModal(leadText);
+      form.reset();
+    }
+
+    function submitCalc() {
+      const name = document.getElementById('calc-name').value.trim() || "Не указано";
+      const phone = document.getElementById('calc-phone').value.trim();
+      if (!phone) {
+        alert("Пожалуйста, укажите ваш номер телефона для связи.");
+        document.getElementById('calc-phone').focus();
+        return;
+      }
+      const area = document.getElementById('area-range').value;
+      const region = document.getElementById('calc-region').value;
+      const price = document.getElementById('calc-price').textContent;
+
+      const leadText = `Здравствуйте, Роберт Юрьевич! Расчет с калькулятора PRISMA:\n• Имя: ${name}\n• Телефон: ${phone}\n• Регион: ${region}\n• Направление: ${currentType}\n• Площадь: ${area} м²\n• Предварительная смета: ${price}`;
+      showReadyLeadModal(leadText);
+    }
+
+    function openOrderModal(serviceName) {
+      document.getElementById('modal-form-step').style.display = 'block';
+      document.getElementById('modal-result-step').style.display = 'none';
+      document.getElementById('modal-title').textContent = "Оформление заявки";
+      document.getElementById('modal-desc').textContent = "Заполните данные — заявка скопируется и сразу откроется чат в мессенджере MAX.";
+      document.getElementById('modal-service').value = serviceName;
+      document.getElementById('order-modal').classList.add('open');
+    }
+
+    function processOrderFromModal() {
+      const service = document.getElementById('modal-service').value.trim();
+      const region = document.getElementById('modal-region').value;
+      const name = document.getElementById('modal-name').value.trim() || "Не указано";
+      const phone = document.getElementById('modal-phone').value.trim();
+
+      if (!phone) {
+        alert("Пожалуйста, введите номер телефона.");
+        document.getElementById('modal-phone').focus();
+        return;
+      }
+
+      const leadText = `Здравствуйте, Роберт Юрьевич! Заявка с сайта PRISMA:\n• Имя: ${name}\n• Телефон: ${phone}\n• Регион: ${region}\n• Услуга: ${service}`;
+      showReadyLeadModal(leadText);
+    }
+
+    function copyLeadAgain() {
+      copyTextToClipboard(lastGeneratedText);
+      alert("Текст заявки снова скопирован в буфер обмена!");
+    }
+
+    function closeModal() {
+      document.getElementById('order-modal').classList.remove('open');
+    }
+
+    updateLeadsCounter();
+  </script>
+</body>
+</html>
